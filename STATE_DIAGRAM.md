@@ -1,5 +1,11 @@
 # Agent State Diagram
 
+Visual representation of the `matching_agent.py` LangGraph workflow.
+This is plain Mermaid syntax -- it renders automatically in the GitHub
+file viewer, VS Code's Markdown preview, and most Markdown tools with no
+extra setup. (You can also paste it into https://mermaid.live for a
+standalone image to drop into the demo video.)
+
 ## Full workflow graph
 
 ```mermaid

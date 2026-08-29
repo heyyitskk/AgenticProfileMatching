@@ -13,5 +13,3 @@ jupyter>=1.0.0
 # Milestone 3: Agentic profile matching
 langgraph>=0.2.0
 
-# Dataset generation (used reportlab only to create the sample PDF resume)
-reportlab>=4.0.0
