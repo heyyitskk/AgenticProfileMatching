@@ -107,7 +107,7 @@ what arguments, so you can see the tool-calling loop in action
 
 ---
 
-## RAG-Based Profile Matching (this milestone)
+## RAG-Based Profile Matching
 
 Builds on the file-system tools above to add a full RAG pipeline that
 matches resumes against job descriptions.
@@ -210,9 +210,7 @@ python generate_dataset.py
 
 ---
 
----
-
-## Agentic Profile Matching (this milestone)
+## Agentic Profile Matching
 
 Wraps Milestones 1 & 2 in a stateful, multi-turn LangGraph agent that
 handles conversational recruiting queries end-to-end.
